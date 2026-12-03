@@ -205,6 +205,7 @@ timestamp_source: "arXiv submission history"
 | 10 | Self-Organizing LLM Agents | 2603.28990 | [2603.28990.md](2603.28990.md) | Multi-agent |
 | 11 | Agent Societies Intellectual Elites | 2604.02674 | [2604.02674.md](2604.02674.md) | Multi-agent |
 | 12 | Self-Organizing MAS for Software Dev | 2603.25928 | [2603.25928.md](2603.25928.md) | Multi-agent |
+| 13 | Survival is the Only Reward (Negative-Space Learning) | 2601.12310 | [2601.12310.md](2601.12310.md) | Self-Training |
 
 ### P. Trending/Hot Papers (10 papers — 2026-05-22 supplement)
 | # | Title | arXiv | File | Category |
